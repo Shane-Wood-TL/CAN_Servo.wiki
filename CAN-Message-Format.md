@@ -4,7 +4,7 @@
 
 |CMD ID   | Name       | Direction     | Signals (Length)  | 
 |---------|------------|---------------|-------------------|
-|0x000    | GET_INFO   | Servo -> Host | version_major (1) <br> version_minor (1) <br> node_id (1) <br> receive_all_id (1)|
+|0x000    | GET_INFO   | Servo -> Host | version_major (1) <br> version_minor (1) <br> [node_id](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#node_id-uint8_t) (1) <br> receive_all_id (1)|
 |0x001    | REBOOT     | Host -> Servo |None |
 |0x002    | SET_MODE   | Host -> Servo | motor_mode (1) <br> motor_status(1)|
 |0x004    | GET_MODE   | Servo -> Host | motor_mode (1) <br> motor_status(1)| |
@@ -34,7 +34,7 @@
 |---------|------------|---------------|-------------------|
 | 0 | version_major | uint8_t | Major number of current firmware version X.0 |
 |1|version_minor|uint8_t|Minor number of current firmware version 0.X|
-|2|node_id|uint8_t|The servo's own ID|
+|2|[node_id](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#node_id-uint8_t)|uint8_t|The servo's own ID|
 |3|receive_all_id|uint8_t|The servo's alternate ID|
 
 ---
