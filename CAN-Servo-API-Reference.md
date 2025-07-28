@@ -224,7 +224,7 @@ Notes:
 
 <br>
 
-### ‎pid_P : float
+### ‎pid_P: float
 The PID loops proportional gain
 
 Notes:
@@ -233,7 +233,7 @@ Notes:
 
 <br>
 
-### ‎pid_I : float
+### ‎pid_I: float
 The PID loops integral gain
 
 Notes:
@@ -242,7 +242,7 @@ Notes:
 
 <br>
 
-### ‎pid_D : float
+### ‎pid_D: float
 The PID loops derivative gain
 
 Notes:
@@ -251,7 +251,7 @@ Notes:
 
 <br>
 
-### ‎led_r : float
+### ‎led_r: float
 The red value of the onboard LED
 
 Notes:
@@ -260,7 +260,7 @@ Notes:
 
 <br>
 
-### ‎led_g : float
+### ‎led_g: float
 The green value of the onboard LED
 
 Notes:
@@ -269,7 +269,7 @@ Notes:
 
 <br>
 
-### ‎led_b : float
+### ‎led_b: float
 The blue value of the onboard LED
 
 Notes:
