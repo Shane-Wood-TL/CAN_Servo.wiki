@@ -1,7 +1,7 @@
 ### node_id: uint8_t 
 The ID that needs to be included in the TWIA message command for this motor to respond to
 
-#### Notes:
+Notes:
 - compile time constant
 - Defined in [servo_info.h](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/include/servo_info.h)
 
@@ -10,7 +10,7 @@ The ID that needs to be included in the TWIA message command for this motor to r
 ### receive_all_id: uint8_t
 All motors with this ID will respond to commands, can only get used for SET commands. Allows multiple motors settings to be changed at once, but still individually with [node_id](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#node_id-uint8_t)
 
-#### Notes:
+Notes:
 - compile time constant
 - Defined in [servo_info.h](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/include/servo_info.h)
 
@@ -19,7 +19,7 @@ All motors with this ID will respond to commands, can only get used for SET comm
 ### version_major: uint8_t
 The version X.0 of the servo firmware, where X is version_major and 0 is [version_minor](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#version_minor-uint8_t)
 
-#### Notes:
+Notes:
 - compile time constant
 - Defined in [servo_info.h](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/include/servo_info.h)
 
@@ -29,7 +29,7 @@ The version X.0 of the servo firmware, where X is version_major and 0 is [versio
 The version 0.X of the servo firmware, where X is version_minor and 0 is [version_major](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#version_major-uint8_t)
 
 
-#### Notes:
+Notes:
 - compile time constant
 - Defined in [servo_info.h](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/include/servo_info.h)
 
@@ -39,7 +39,7 @@ The version 0.X of the servo firmware, where X is version_minor and 0 is [versio
 How many samples are taken for running average. This is used to determine overcurrent
 
 
-#### Notes:
+Notes:
 - compile time constant
 - Defined in [running_average.h](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/include/supporting/running_average.h)
 
@@ -49,7 +49,7 @@ How many samples are taken for running average. This is used to determine overcu
 The maximum value that can be obtained from the encoder 
 
 
-#### Notes:
+Notes:
 - compile time constant
 - Defined in [read_position_task.h](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/include/tasks/read_position_task.h)
 - Will be deprecated for a uint16_t so that if a larger value is detected it can be updated, along with commands to get /set this value  
@@ -61,7 +61,7 @@ The maximum value that can be obtained from the encoder
 The minimum value that can be obtained from the encoder 
 
 
-#### Notes:
+Notes:
 - compile time constant
 - Defined in [read_position_task.h](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/include/tasks/read_position_task.h)
 - Will be deprecated for a uint16_t so that if a smaller value is detected it can be updated, along with commands to get /set this value  
@@ -72,7 +72,7 @@ The minimum value that can be obtained from the encoder
 The CAN bus speed
 
 
-#### Notes:
+Notes:
 - compile time constant
 - Defined in [can_bus_task.cpp, line 7](https://github.com/Shane-Wood-TL/CAN_Servo/blob/efb3e8d0e680e1465407573305fe75d60644f67e/01_Code/can_servo/main/tasks/can_bus_task.cpp#L7C18-L7C47)
 - Will be deprecated for a macro that allows for the changing of baud rate without needing to enter a source file
@@ -80,12 +80,11 @@ The CAN bus speed
 <br>
 
 
-
 ### ‎motor_speed: int16_t
 The current motor speed
 
 
-#### Notes:
+Notes:
 - Protected by motor_speed_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -96,7 +95,7 @@ The current motor status <br>
 Current options for this are: OVERTEMP, OVERCURRENT, AWAKE, SLEEP, ERROR
 
 
-#### Notes:
+Notes:
 - Protected by motor_status_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 - Enum for values defined in [all_includes.h](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/include/all_includes.h)
@@ -108,7 +107,7 @@ The current motor status <br>
 Current options for this are: POSITION_CONTROL, VELOCITY_CONTROL
 
 
-#### Notes:
+Notes:
 - Protected by motor_status_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 - Enum for values defined in [all_includes.h](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/include/all_includes.h)
@@ -119,7 +118,7 @@ Current options for this are: POSITION_CONTROL, VELOCITY_CONTROL
 The last measured current draw
 
 
-#### Notes:
+Notes:
 - Protected by current_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -129,7 +128,7 @@ The last measured current draw
 The maximum current draw detected since startup
 
 
-#### Notes:
+Notes:
 - Protected by current_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -139,7 +138,7 @@ The maximum current draw detected since startup
 The maximum current draw that is allowed
 
 
-#### Notes:
+Notes:
 - Protected by current_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -150,7 +149,7 @@ The maximum current draw that is allowed
 The last measured motor temperature
 
 
-#### Notes:
+Notes:
 - Protected by temperature_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -160,7 +159,7 @@ The last measured motor temperature
 The maximum motor temperature measured since startup
 
 
-#### Notes:
+Notes:
 - Protected by temperature_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -170,7 +169,7 @@ The maximum motor temperature measured since startup
 The maximum motor temperature that is allowed
 
 
-#### Notes:
+Notes:
 - Protected by temperature_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -181,7 +180,7 @@ The motors angle offset in degrees <br>
 Current + offset_value = target_value; 
 
 
-#### Notes:
+Notes:
 - Protected by motor_offset_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -191,7 +190,7 @@ Current + offset_value = target_value;
 The target angle that the motor will go to in position mode
 
 
-#### Notes:
+Notes:
 - Protected by target_angle_velocity_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -201,7 +200,7 @@ The target angle that the motor will go to in position mode
 The target velocity that the motor will go to in velocity mode
 
 
-#### Notes:
+Notes:
 - Protected by target_angle_velocity_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -210,7 +209,7 @@ The target velocity that the motor will go to in velocity mode
 ### ‎current_angle: float
 The servo's current angle
 
-#### Notes:
+Notes:
 - Protected by current_angle_velocity_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -219,7 +218,7 @@ The servo's current angle
 ### ‎current_velocity: float
 The servo's current velocity
 
-#### Notes:
+Notes:
 - Protected by current_angle_velocity_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -228,7 +227,7 @@ The servo's current velocity
 ### ‎pid_P : float
 The PID loops proportional gain
 
-#### Notes:
+Notes:
 - Protected by PID_values_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -237,7 +236,7 @@ The PID loops proportional gain
 ### ‎pid_I : float
 The PID loops integral gain
 
-#### Notes:
+Notes:
 - Protected by PID_values_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -246,7 +245,7 @@ The PID loops integral gain
 ### ‎pid_D : float
 The PID loops derivative gain
 
-#### Notes:
+Notes:
 - Protected by PID_values_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -255,7 +254,7 @@ The PID loops derivative gain
 ### ‎led_r : float
 The red value of the onboard LED
 
-#### Notes:
+Notes:
 - Protected by LED_RGB_values_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -264,7 +263,7 @@ The red value of the onboard LED
 ### ‎led_g : float
 The green value of the onboard LED
 
-#### Notes:
+Notes:
 - Protected by LED_RGB_values_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
@@ -273,7 +272,7 @@ The green value of the onboard LED
 ### ‎led_b : float
 The blue value of the onboard LED
 
-#### Notes:
+Notes:
 - Protected by LED_RGB_values_mutex
 - Defined in [main.cpp](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/main/main.cpp)
 
