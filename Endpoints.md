@@ -8,7 +8,7 @@ The data structure for these looks like the following
 
 Some values (if they are read only, as specified by READ) can only be acquired, while others can be read and written to (READ_WRITE).
 
-
+## Endpoint IDs
 | Endpoint ID | Name                                | Length | Access      |
 | -- | ----------------------------------- | ------ | ----------- |
 | 0  | [node_id](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#node_id-uint8_t)                 | 1      | READ        |
