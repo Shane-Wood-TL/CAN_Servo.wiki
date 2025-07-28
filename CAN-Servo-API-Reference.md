@@ -1,5 +1,5 @@
 ### node_id: uint8_t 
-The ID that needs to be included in the TWIA message command for this motor to respond to
+The ID that needs to be included in the TWAI message command for this motor to respond to
 
 Notes:
 - compile time constant
