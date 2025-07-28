@@ -17,8 +17,8 @@
 |0x012    | SET_TEMPERATURE_LIMIT | Host -> Servo | [motor_temperature_limit](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#motor_temperature_limit-float) (4) |
 |0x014    | SET_LED_COMMAND | Host -> Servo | [led_r](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#led_r-float) (1) <br> [led_g](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#led_g-float) (1) <br> [led_b](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#led_b-float) (1) |
 |0x016    | SET_PID_COMMAND | Host -> Servo | pid_message_type (1) <br> If PID_MESSAGE_P: [pid_P](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#pid_p-float) (4) <br> If PID_MESSAGE_I: [pid_I](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#pid_i-float) (4) <br> If PID_MESSAGE_D: [pid_D](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/CAN-Servo-API-Reference#pid_d-float) (4) <br>|
-|0x018    | RXSDO | Host -> Servo | Endpoint_ID (1) <br> Values(0 to 4)|
-|0x01E    | TXSDO | Servo -> Host | Endpoint_ID (1) <br> Values(0 to 4)|
+|0x018    | RXSDO | Host -> Servo | [Endpoint_ID](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/Endpoints#endpoint-ids) (1) <br> Values(0 to 4)|
+|0x01E    | TXSDO | Servo -> Host | [Endpoint_ID](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/Endpoints#endpoint-ids) (1) <br> Values(0 to 4)|
 
 
 
@@ -172,7 +172,7 @@
 
 | Start Byte | Name        | Type             | Description                            |
 |------------|-------------|------------------|----------------------------------------|
-| 0          | Endpoint_ID | uint8_t          | Target endpoint ID                     |
+| 0          | [Endpoint_ID](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/Endpoints#endpoint-ids) | uint8_t          | Target endpoint ID                     |
 | 1–4        | Values      | uint8_t[0–4]     | Optional payload values (0 to 4 bytes) |
 
 ---
@@ -183,6 +183,6 @@
 
 | Start Byte | Name        | Type             | Description                            |
 |------------|-------------|------------------|----------------------------------------|
-| 0          | Endpoint_ID | uint8_t          | Source endpoint ID                     |
+| 0          | [Endpoint_ID](https://github.com/Shane-Wood-TL/CAN_Servo/wiki/Endpoints#endpoint-ids)| uint8_t          | Source endpoint ID                     |
 | 1–4        | Values      | uint8_t[0–4]     | Optional payload values (0 to 4 bytes) |
 
