@@ -1,5 +1,5 @@
 # Endpoints
-## To be used with TXSDO and RXSDO to change / get values for the servo, some of these do not have a direct command, while others do.
+To be used with TXSDO and RXSDO to change / get values for the servo, some of these do not have a direct command, while others do.
 A breakdown of these can be found in [endpoints.h](https://github.com/Shane-Wood-TL/CAN_Servo/blob/TX_RXSDO_and_Reboot/01_Code/can_servo/include/endpoints.h)
 
 The data structure for these looks like the following
